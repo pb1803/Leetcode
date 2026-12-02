@@ -1,40 +1,49 @@
 class Solution {
 public:
     int longestOnes(vector<int>& nums, int k) {
-        int z=0;
-        int l=0,r=0;
-        int maxlen = 0 ;
+        int l=0,r=0,z=0;
+        int len=0;
         while(r<nums.size())
         {
-            if(nums[r]!=0 )
+            if(nums[r]==1 )
             {
-                maxlen = max(maxlen,(r-l+1));
-                r++;
-            }
-            else 
-            {   z++;
-                if(z<=k)
+                
+                if (z<=k)
+                {len = max(len,(r-l+1));
+                r++;}
+                else
                 {
-                    maxlen = max(maxlen,(r-l+1));
-                    r++;
-                    
-                }
-                else 
-                {
-                    while(z>k)
+                    if(nums[l]==1) l++;
+                    else 
                     {
-                        if(nums[l]==1) l++;
-                        else 
-                        {
-                            z--;
-                            l++;
-                        }
+                        z--;
+                        l++;
                     }
+                }
+
+            }
+            else
+            {
+              if(z<k)
+              {
+                z++;
+                len = max(len,(r-l+1));
+                r++;
+              }
+              else
+              {
+               if(nums[l]==0)
+                {
+                    l++;
                     r++;
                 }
+                else
+                {
+                    l++;
+                }
+              }
             }
-
         }
-        return maxlen;
+        return len;
     }
 };
