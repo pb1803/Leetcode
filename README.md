@@ -62,6 +62,7 @@
 | [0169-majority-element](https://github.com/pb1803/Leetcode/tree/master/0169-majority-element) |
 | [0260-single-number-iii](https://github.com/pb1803/Leetcode/tree/master/0260-single-number-iii) |
 | [0486-predict-the-winner](https://github.com/pb1803/Leetcode/tree/master/0486-predict-the-winner) |
+| [1004-max-consecutive-ones-iii](https://github.com/pb1803/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1250-check-if-it-is-a-good-array](https://github.com/pb1803/Leetcode/tree/master/1250-check-if-it-is-a-good-array) |
 | [1386-cinema-seat-allocation](https://github.com/pb1803/Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [1441-build-an-array-with-stack-operations](https://github.com/pb1803/Leetcode/tree/master/1441-build-an-array-with-stack-operations) |
@@ -211,6 +212,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/pb1803/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1872-stone-game-viii](https://github.com/pb1803/Leetcode/tree/master/1872-stone-game-viii) |
 | [3903-smallest-stable-index-i](https://github.com/pb1803/Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/pb1803/Leetcode/tree/master/3904-smallest-stable-index-ii) |
@@ -234,6 +236,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pb1803/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1004-max-consecutive-ones-iii](https://github.com/pb1803/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/pb1803/Leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 ## Enumeration
 |  |
@@ -306,4 +309,8 @@
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/pb1803/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/pb1803/Leetcode/tree/master/0232-implement-queue-using-stacks) |
+## Binary Search
+|  |
+| ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/pb1803/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
