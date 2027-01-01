@@ -318,6 +318,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/pb1803/Leetcode/tree/master/0278-first-bad-version) |
 | [1004-max-consecutive-ones-iii](https://github.com/pb1803/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Tree
 |  |
@@ -355,4 +356,8 @@
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/pb1803/Leetcode/tree/master/0543-diameter-of-binary-tree) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/pb1803/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
